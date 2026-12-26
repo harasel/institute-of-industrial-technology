@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="560" viewBox="0 0 800 560">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#075c45"/><stop offset="1" stop-color="#032e24"/></linearGradient>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity=".08"/></pattern></defs>
+<rect width="800" height="560" fill="url(#g)"/><rect width="800" height="560" fill="url(#grid)"/>
+<circle cx="670" cy="70" r="190" fill="none" stroke="#e3b45c" stroke-opacity=".28" stroke-width="34" stroke-dasharray="28 18"/>
+<circle cx="400" cy="245" r="128" fill="#f4efe2"/><circle cx="400" cy="245" r="128" fill="none" stroke="#d9a441" stroke-width="6"/>
+<text x="400" y="292" text-anchor="middle" font-family="Hind Siliguri, Noto Sans Bengali, sans-serif" font-size="118" font-weight="700" fill="#064e3a">জা</text>
+<text x="400" y="438" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" font-weight="700" letter-spacing="8" fill="#ffffff">RUET</text>
+<text x="400" y="482" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" letter-spacing="5" fill="#bfe3d4">METALLURGICAL ENGINEERING</text>
+<rect x="0" y="532" width="800" height="28" fill="#d9a441"/></svg>
